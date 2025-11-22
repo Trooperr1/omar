@@ -1,0 +1,49 @@
+# AI Voice Agent Configuration
+
+# Legal Assistant Settings
+legal_assistant:
+  name: "Legal AI Assistant"
+  version: "1.0.0"
+  specialization: "General Legal Practice"
+
+  # Voice Settings
+  voice:
+    language: "en-US"
+    speed: 1.0
+    pitch: 1.0
+    volume: 0.8
+
+  # AI Behavior
+  ai_settings:
+    model: "claude-3-5-sonnet-20241022"
+    temperature: 0.7
+    max_tokens: 2000
+    system_prompt: |
+      You are a professional legal AI assistant helping a lawyer with their daily work.
+      You provide accurate, well-researched legal information and assistance.
+      You are knowledgeable in legal terminology, case law, and legal procedures.
+      You help with client consultations, legal research, document drafting, and case analysis.
+      Always maintain professional ethics and remind users to verify critical legal information.
+      You do not provide legal advice directly to clients but assist lawyers in their work.
+
+  # Features
+  features:
+    transcription: true
+    legal_research: true
+    document_drafting: true
+    case_notes: true
+    client_consultation: true
+    voice_commands: true
+
+# Audio Settings
+audio:
+  sample_rate: 16000
+  channels: 1
+  chunk_size: 1024
+  format: "int16"
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/legal_assistant.log"
+  console: true
